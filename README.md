@@ -18,7 +18,7 @@ config in `config/defconfig`.
 | Build | State |
 |---|---|
 | rescue-1m4 (body 972,320 B) | **Hardware-verified**: flashed to NAND, boots NAND root + SD entries, rescue shell works |
-| rescue-1m5 (body 975,448 B, this source) | Staged, **not yet flashed**: SD detection overlaps the countdown instead of blocking ~5 s before the menu |
+| rescue-1m5 (body 975,448 B, this source) | **Hardware-verified** (2026-12-20): flashed to NAND, SD detection overlaps the countdown instead of blocking ~5 s before the menu, NAND default boot works |
 
 ## Why it looks like this
 

@@ -41,8 +41,8 @@ system it boots is zaurus-sl7500c-linux. Credits: jejer
 
 ## Status honesty
 
-rescue-1m4 is hardware-verified. rescue-1m5 (async SD, current
-source) is staged but not yet flashed; say so until it is.
+rescue-1m4 and rescue-1m5 (async SD, current source) are both
+hardware-verified, flashed to NAND (2026-12-20).
 Unverified builds must be labelled unverified, with body size
 and sha256 to tell builds apart.
 
