@@ -1,0 +1,6 @@
+out/
+zImage
+zImage-*
+initrd.bin
+*.jffs2
+updater.sh

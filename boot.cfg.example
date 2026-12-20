@@ -1,0 +1,11 @@
+# SD boot menu for the SL-7500C chainloader.
+# Put this file at boot/boot.cfg on a FAT SD card, kernels and
+# initramfs images alongside it in boot/.
+# TIMEOUT (seconds) may only shorten the chainloader countdown;
+# TIMEOUT=0 disables auto-boot. Any key stops the countdown.
+TIMEOUT=5
+
+LABEL=Linux 7.3.1 sl12 (SD)
+KERNEL=/boot/zImage-sl12
+INITRD=/boot/initramfs-sl12.cpio.gz
+APPEND=console=tty1 rdinit=/init quiet loglevel=3
