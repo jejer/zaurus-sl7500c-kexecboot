@@ -8,7 +8,7 @@ rescue shell. No GUI, no BusyBox. It replaces the old kexecboot
 v0.6 in the NAND kernel partition.
 
 Companion project (the main system it boots):
-[zaurus-sl7500c-linux](https://github.com/) — Linux 7.3.1 +
+[zaurus-sl7500c-linux](https://github.com/jejer/zaurus-sl7500c-linux) — Linux 7.3.1 +
 BusyBox rootfs for the same machine. The chainloader kernel is
 built from that project's patched 7.3.1 tree with the trimmed
 config in `config/defconfig`.
